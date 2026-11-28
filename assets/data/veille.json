@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -119,34 +119,34 @@
       "entries": [
         {
           "date": "27 novembre 2026",
-          "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
+          "title": "Honor veut envahir le pied des sapins de Noël avec le Honor 600 : il passe à -45% ⚡",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
-          "summary": "Anthropic a conçu Siren, un piège destiné à ses propres IA, en cas de problème. L'outil doit venir vérifier si un agent IA, comme Claude, est tenté d’enfreindre ses propres règles quand l'occasion se présente.",
+          "url": "https://www.01net.com/bons-plans/honor-veut-envahir-le-pied-des-sapins-de-noel-avec-le-honor-600-il-passe-a-45.html",
+          "summary": "Le Honor 600 est un smartphone de milieu de gamme qui converge vers le haut de gamme sur un certain nombre de points. Cela vaut pour la photographie, l'autonomie ou encore l'intelligence artificielle. Qui plus est, son tarif s'effondre s...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "27 novembre 2026",
-          "title": "Passer à l’IA en mode pro sans savoir coder : ce VPS Hostinger coûte moins de 5 € par mois",
+          "date": "28 novembre 2026",
+          "title": "Honor Magic 8 Pro : bradé à -44%, le Honor Magic 8 Pro se vend par camions (ce samedi seulement) 🚛",
           "source": "01net",
-          "url": "https://www.01net.com/bons-plans/passer-a-lia-en-mode-pro-sans-savoir-coder-ce-vps-hostinger-coute-moins-de-5-e-par-mois.html",
-          "summary": "Jusqu'au Cyber Monday, le VPS d'Hostinger descend à 4,94 € par mois et s'installe en un clic, de quoi profiter d'agents IA même sans savoir coder.",
+          "url": "https://www.01net.com/bons-plans/honor-magic-8-pro-avec-44-ce-honor-magic-8-pro-va-partir-aussi-vite-quil-est-arrive.html",
+          "summary": "Le Honor Magic 8 Pro est un smartphone haut de gamme qui tourne sous Android. Avec une grosse solidité du côté de la photographie, des performances et des fonctionnalités d'IA, il est disponible depuis cette année... Il tombe à 720 euros...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "27 novembre 2026",
-          "title": "512 Go SSD, 16 Go RAM, Intel Ultra 5, Windows 11 Pro… et -40% sur ce mini PC du tonnerre ⚡",
+          "date": "28 novembre 2026",
+          "title": "J’ai testé une copie chinoise du Mac mini sous Windows : idée géniale ou plan galère ?",
           "source": "01net",
-          "url": "https://www.01net.com/bons-plans/512-go-ssd-16-go-ram-intel-core-ultra-5-windows-11-pro-et-40-sur-ce-mini-pc-du-tonnerre.html",
-          "summary": "Alors que le secteur de l'IA a fait exploser le coût de la RAM, et donc des ordinateurs, voici une très belle offre dans le cadre de Black Friday.",
+          "url": "https://www.01net.com/tests/test-vzmore-ax9-max-ai-mini-pc-avis.html",
+          "summary": "Inspiré très directement du célèbre Mac mini d'Apple, le VZMore AX9 Max AI entend prouver qu'un mini-PC sous Windows peut lui tenir la dragée haute. Connectique généreuse, puce AMD musclée et interface épurée : nous avons mis à l'épreuve...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "27 novembre 2026",
-          "title": "Honor vide le stock de Magic 8 Lite : la version 512 Go se vend comme des bûches de Noël (-41%) 🪵",
-          "source": "01net",
-          "url": "https://www.01net.com/bons-plans/honor-vide-le-stock-de-magic-8-lite-la-version-512-go-se-vend-comme-des-buches-de-noel-41.html",
-          "summary": "Le Honor Magic 8 Lite est un smartphone de milieu de gamme qui inclut plusieurs fonctionnalités d'IA et une longue autonomie. Sur AliExpress, son prix avoisine celui d'un modèle d'entrée de gamme grâce à cette offre flash de Black Friday.",
+          "date": "26 novembre 2026",
+          "title": "Claude : les artefacts peuvent désormais être installés comme des applications sur Windows et Mac",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/claude-artefacts-applications-mac-windows/",
+          "summary": "Anthropic lance Install as app : les artefacts de Claude s’installent comme des applications Mac et Windows, avec un accès complet possible à l’ordinateur.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
