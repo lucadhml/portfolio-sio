@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -69,14 +69,6 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "25 novembre 2026",
-          "title": "VMware vCenter et ESX : trois nouvelles failles critiques, cinq jours après la faille zero-day",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/vmware-vcenter-esx-cve-2026-123903-failles-novembre/",
-          "summary": "Cinq jours après la zero-day CVE-2026-123890, Broadcom corrige 23 failles VMware, dont la CVE-2026-123903 dans vCenter et deux failles critiques dans ESX.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
           "date": "27 novembre 2026",
           "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
           "source": "IT-Connect",
@@ -90,6 +82,14 @@
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
+          "date": "26 novembre 2026",
+          "title": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
+          "summary": "Pétroliers, méthanier : jusqu’à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l’Iran.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,27 +118,27 @@
       ],
       "entries": [
         {
-          "date": "27 novembre 2026",
-          "title": "Honor veut envahir le pied des sapins de Noël avec le Honor 600 : il passe à -45% ⚡",
+          "date": "29 novembre 2026",
+          "title": "Recalé au contrôle technique, il utilise l’IA pour pirater sa vieille Jeep de 1994",
           "source": "01net",
-          "url": "https://www.01net.com/bons-plans/honor-veut-envahir-le-pied-des-sapins-de-noel-avec-le-honor-600-il-passe-a-45.html",
-          "summary": "Le Honor 600 est un smartphone de milieu de gamme qui converge vers le haut de gamme sur un certain nombre de points. Cela vaut pour la photographie, l'autonomie ou encore l'intelligence artificielle. Qui plus est, son tarif s'effondre s...",
+          "url": "https://www.01net.com/actualites/recale-controle-technique-utilise-ia-pour-pirater-vieille-jeep-1994-passe-contre-visite-haut-la-main.html",
+          "summary": "Une vieille Jeep échouant au test antipollution du contrôle technique, c’est assez prévisible. Un Américain ne s’est pourtant pas dégonflé et a piraté le calculateur de son véhicule à l’aide de l’intelligence artificielle. Résultat, un e...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "28 novembre 2026",
-          "title": "Honor Magic 8 Pro : bradé à -44%, le Honor Magic 8 Pro se vend par camions (ce samedi seulement) 🚛",
+          "date": "29 novembre 2026",
+          "title": "Et si votre télé tournait une série sur vous grâce à l’IA ? L’étonnant projet de Google",
           "source": "01net",
-          "url": "https://www.01net.com/bons-plans/honor-magic-8-pro-avec-44-ce-honor-magic-8-pro-va-partir-aussi-vite-quil-est-arrive.html",
-          "summary": "Le Honor Magic 8 Pro est un smartphone haut de gamme qui tourne sous Android. Avec une grosse solidité du côté de la photographie, des performances et des fonctionnalités d'IA, il est disponible depuis cette année... Il tombe à 720 euros...",
+          "url": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
+          "summary": "Un brevet déposé en 2025 décrit une chaîne de télévision générée par IA, nourrie de votre visage, de votre voix et de vos données. Avec de la publicité insérée directement dans vos propres aventures.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "28 novembre 2026",
-          "title": "J’ai testé une copie chinoise du Mac mini sous Windows : idée géniale ou plan galère ?",
+          "date": "29 novembre 2026",
+          "title": "Black Friday finit demain, pourtant le Pixel 11 Pro se prend quand même une ristourne : il est à 893€",
           "source": "01net",
-          "url": "https://www.01net.com/tests/test-vzmore-ax9-max-ai-mini-pc-avis.html",
-          "summary": "Inspiré très directement du célèbre Mac mini d'Apple, le VZMore AX9 Max AI entend prouver qu'un mini-PC sous Windows peut lui tenir la dragée haute. Connectique généreuse, puce AMD musclée et interface épurée : nous avons mis à l'épreuve...",
+          "url": "https://www.01net.com/bons-plans/black-friday-finit-demain-pourtant-le-pixel-11-pro-se-prend-quand-meme-une-ristourne-il-est-a-893e.html",
+          "summary": "Le Pixel 11 Pro est un smartphone haut de gamme, c'est le modèle de la dernière génération de Google. Ses qualités principales sont la photo, les performances et les fonctionnalités d'IA qui accompagnent Android. Si Amazon termine son Bl...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
