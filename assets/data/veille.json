@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -69,6 +69,14 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
+          "date": "30 novembre 2026",
+          "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+          "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d’exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu’il faut savoir.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "27 novembre 2026",
           "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
           "source": "IT-Connect",
@@ -82,14 +90,6 @@
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "26 novembre 2026",
-          "title": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-          "summary": "Pétroliers, méthanier : jusqu’à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l’Iran.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,27 +118,27 @@
       ],
       "entries": [
         {
-          "date": "29 novembre 2026",
-          "title": "Recalé au contrôle technique, il utilise l’IA pour pirater sa vieille Jeep de 1994",
+          "date": "30 novembre 2026",
+          "title": "Il fait livrer son iPhone 18 Pro en point relais pour éviter le vol, un escroc le récupère à sa place",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/recale-controle-technique-utilise-ia-pour-pirater-vieille-jeep-1994-passe-contre-visite-haut-la-main.html",
-          "summary": "Une vieille Jeep échouant au test antipollution du contrôle technique, c’est assez prévisible. Un Américain ne s’est pourtant pas dégonflé et a piraté le calculateur de son véhicule à l’aide de l’intelligence artificielle. Résultat, un e...",
+          "url": "https://www.01net.com/actualites/il-fait-livrer-son-iphone-18-pro-en-point-relais-pour-eviter-le-vol-un-escroc-le-recupere-a-sa-place.html",
+          "summary": "Un Rochelais s'est fait voler l'iPhone 18 Pro commandé sur le site d'Apple, récupéré avant lui dans un point relais UPS par un inconnu muni d'une carte d'identité qui aurait été falsifiée par intelligence artificielle. Deux mois plus tar...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "29 novembre 2026",
-          "title": "Et si votre télé tournait une série sur vous grâce à l’IA ? L’étonnant projet de Google",
+          "date": "30 novembre 2026",
+          "title": "Pixel 11 : après avoir vidé le stock de la version 256 Go, Amazon s’attaque à celle de 512 Go (-34%) ⚡️",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
-          "summary": "Un brevet déposé en 2025 décrit une chaîne de télévision générée par IA, nourrie de votre visage, de votre voix et de vos données. Avec de la publicité insérée directement dans vos propres aventures.",
+          "url": "https://www.01net.com/bons-plans/pixel-11-apres-avoir-vide-le-stock-de-la-version-256-go-amazon-sattaque-a-celle-de-512-go-34.html",
+          "summary": "Le Pixel 11 est le dernier smartphone de Google, il se positionne sur un segment premium avec une orientation vers l'IA et la photo. Black Friday finit ce soir à minuit sur Amazon, vous avez encore quelques heures pour le sécuriser à moi...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "29 novembre 2026",
-          "title": "Black Friday finit demain, pourtant le Pixel 11 Pro se prend quand même une ristourne : il est à 893€",
+          "date": "30 novembre 2026",
+          "title": "J’ai testé le DJI Romo P2 pendant deux mois : plus agile, moins cher, mais mis a mal par un rival inattendu",
           "source": "01net",
-          "url": "https://www.01net.com/bons-plans/black-friday-finit-demain-pourtant-le-pixel-11-pro-se-prend-quand-meme-une-ristourne-il-est-a-893e.html",
-          "summary": "Le Pixel 11 Pro est un smartphone haut de gamme, c'est le modèle de la dernière génération de Google. Ses qualités principales sont la photo, les performances et les fonctionnalités d'IA qui accompagnent Android. Si Amazon termine son Bl...",
+          "url": "https://www.01net.com/tests/jai-teste-le-dji-romo-p2-pendant-deux-mois-plus-agile-moins-cher-mais-mis-a-mal-par-un-rival-inattendu.html",
+          "summary": "Un an après le Romo P, DJI revient avec un Romo P2 plus puissant, capable d'enjamber les seuils et lancé 600 euros moins cher. Après deux mois passés sur mon carrelage, j'ai voulu savoir si cette deuxième génération corrigeait vraiment c...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
