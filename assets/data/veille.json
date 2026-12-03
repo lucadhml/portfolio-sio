@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -69,11 +69,11 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "30 novembre 2026",
-          "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+          "date": "2 décembre 2026",
+          "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
-          "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d’exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu’il faut savoir.",
+          "url": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+          "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu’il faut savoir.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
@@ -85,11 +85,11 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "30 novembre 2026",
-          "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-          "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d’exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l’essentiel.",
+          "date": "21 janvier 2026",
+          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
+          "source": "CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
+          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,19 +118,19 @@
       ],
       "entries": [
         {
-          "date": "1 décembre 2026",
-          "title": "Course à l’IA : Anthropic lève le pied et demande à ses rivaux d’en faire autant",
+          "date": "2 décembre 2026",
+          "title": "On a testé ChatGPT Dots, l’assistant IA proactif qui va vous changer la vie",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/course-ia-anthropic-leve-pied-demande-rivaux-faire-autant.html",
-          "summary": "Anthropic retarde d’au moins six semaines l’entraînement de son prochain modèle d’IA. Dario Amodei, le patron du géant de l'IA, veut d’abord renforcer la sécurité de ses systèmes. Il réclame aussi des lois pour encadrer la course à l’int...",
+          "url": "https://www.01net.com/actualites/test-chatgpt-dots-nouvel-assistant-personnel-ia.html",
+          "summary": "OpenAI lance Dots, un assistant personnel intégré à ChatGPT. Capable de traiter des mails, utiliser des applications à votre place et poursuivre une tâche en arrière-plan, il ambitionne de révolutionner notre utilisation de l'IA. Nous l’...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "1 décembre 2026",
-          "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
+          "date": "2 décembre 2026",
+          "title": "L’Europe impose un marqueur invisible aux contenus générés par l’intelligence artificielle",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
-          "summary": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalement...",
+          "url": "https://www.01net.com/actualites/leurope-impose-un-marqueur-invisible-aux-contenus-generes-par-lintelligence-artificielle.html",
+          "summary": "L’Union européenne renforce ses règles face aux contenus générés par IA. Après de premières mesures de transparence cet été, les développeurs doivent désormais marquer leurs productions pour faciliter leur identification.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -142,11 +142,11 @@
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "1 décembre 2026",
-          "title": "Amazon dévoile AWS Quick, son alternative IA à la suite Office",
+          "date": "2 décembre 2026",
+          "title": "Une recharge plus rapide avec une simple mise à jour de la voiture : voici l’astuce étonnante de Xpeng",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/amazon-devoile-aws-quick-son-alternative-ia-a-la-suite-office.html",
-          "summary": "Traitement de texte, tableur, présentations : Amazon muscle sa suite Quick avec trois applications où des agents IA rédigent, corrigent et mettent à jour vos fichiers. Microsoft et Google voient arriver un troisième larron.",
+          "url": "https://www.01net.com/actualites/une-recharge-plus-rapide-avec-une-simple-mise-a-jour-de-la-voiture-voici-lastuce-etonnante-de-xpeng.html",
+          "summary": "Xpeng entend repousser les limites de la recharge rapide avec une évolution de ses batteries, qui passeront de 5C à 6C grâce à une simple mise à jour. Le constructeur chinois présente également de nouvelles fonctionnalités de conduite as...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
