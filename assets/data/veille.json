@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -119,34 +119,34 @@
       "entries": [
         {
           "date": "2 décembre 2026",
-          "title": "On a testé ChatGPT Dots, l’assistant IA proactif qui va vous changer la vie",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/test-chatgpt-dots-nouvel-assistant-personnel-ia.html",
-          "summary": "OpenAI lance Dots, un assistant personnel intégré à ChatGPT. Capable de traiter des mails, utiliser des applications à votre place et poursuivre une tâche en arrière-plan, il ambitionne de révolutionner notre utilisation de l'IA. Nous l’...",
+          "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+          "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l’on sait.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "2 décembre 2026",
-          "title": "L’Europe impose un marqueur invisible aux contenus générés par l’intelligence artificielle",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/leurope-impose-un-marqueur-invisible-aux-contenus-generes-par-lintelligence-artificielle.html",
-          "summary": "L’Union européenne renforce ses règles face aux contenus générés par IA. Après de premières mesures de transparence cet été, les développeurs doivent désormais marquer leurs productions pour faciliter leur identification.",
+          "date": "3 décembre 2026",
+          "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+          "summary": "Alertée par des découvertes de labos d’IA sur le chiffrement actuel, la NSA demande d’accélérer le passage au post-quantique. Voici ce qu’il faut savoir.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "3 décembre 2026",
+          "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+          "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu’il faut savoir.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
           "date": "1 décembre 2026",
-          "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
+          "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
-          "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l’essentiel.",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "2 décembre 2026",
-          "title": "Une recharge plus rapide avec une simple mise à jour de la voiture : voici l’astuce étonnante de Xpeng",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/une-recharge-plus-rapide-avec-une-simple-mise-a-jour-de-la-voiture-voici-lastuce-etonnante-de-xpeng.html",
-          "summary": "Xpeng entend repousser les limites de la recharge rapide avec une évolution de ses batteries, qui passeront de 5C à 6C grâce à une simple mise à jour. Le constructeur chinois présente également de nouvelles fonctionnalités de conduite as...",
+          "url": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+          "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
