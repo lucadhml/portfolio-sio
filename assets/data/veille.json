@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -118,6 +118,22 @@
       ],
       "entries": [
         {
+          "date": "6 décembre 2026",
+          "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
+          "summary": "ChatGPT et ses rivaux ont déjà avalé tout le texte disponible sur Internet. Un enfant de 4 ans, lui, a absorbé le même volume de données rien qu'en ouvrant les yeux. Le pionnier de l'IA a fait le calcul.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "6 décembre 2026",
+          "title": "Fini les turbulences en avion ? L’IA s’invite dans le cockpit pour rendre les vols plus agréables",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/fini-les-turbulences-en-avion-lia-sinvite-dans-le-cockpit-pour-rendre-les-vols-plus-agreables.html",
+          "summary": "L’intelligence artificielle pourrait permettre de mieux anticiper les turbulences aériennes en analysant les nombreuses données collectées pendant les vols. Si des technologies prometteuses existent déjà, prédire ces phénomènes complexes...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
           "date": "2 décembre 2026",
           "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
           "source": "IT-Connect",
@@ -126,27 +142,11 @@
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "5 décembre 2026",
-          "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
+          "date": "6 décembre 2026",
+          "title": "J’ai installé macOS dans Windows 11, et c’est étonnement facile",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
-          "summary": "Trois mois ont suffi à un modèle chinois pour égaler une IA d'Anthropic. Et au moment où l'écart se compte en mois, DeepSeek publie les conditions sous lesquelles il gardera ses prochaines IA sous clé.",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "5 décembre 2026",
-          "title": "Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html",
-          "summary": "Un processeur français, quatre accélérateurs néerlandais et une promesse : libérer l'Europe des puces américaines pour ses données sensibles. Sous le capot, la machine joue pourtant dans la catégorie d'une carte Nvidia sortie il y a six...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "4 décembre 2026",
-          "title": "« Plus important que jamais » : face à l’IA, l’ANSSI appelle la France à blinder son chiffrement",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/plus-important-que-jamais-face-a-lia-lanssi-appelle-la-france-a-blinder-son-chiffrement.html",
-          "summary": "L’ANSSI a réagi ce vendredi 4 décembre à l’alerte américaine sur le chiffrement. Selon l’agence française de cybersécurité, les récentes avancées réalisées grâce à l’IA n’ont « pas d’implication pratique immédiate ». Elle appelle tout de...",
+          "url": "https://www.01net.com/astuces/jai-installe-macos-dans-windows-11-et-cest-etonnement-facile.html",
+          "summary": "Utiliser le système d’exploitation d’Apple sans posséder un Mac et sans avoir de connaissances techniques particulières est désormais possible. Une nouvelle application permet d’installer une machine virtuelle de macOS dans Windows 11 en...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
