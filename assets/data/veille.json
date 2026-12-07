@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -69,11 +69,11 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "2 décembre 2026",
-          "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+          "date": "7 décembre 2026",
+          "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
-          "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu’il faut savoir.",
+          "url": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+          "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
@@ -118,35 +118,35 @@
       ],
       "entries": [
         {
-          "date": "6 décembre 2026",
-          "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
+          "date": "7 décembre 2026",
+          "title": "Meta Muse est disponible en Europe : voici ce que cette nouvelle IA peut faire pour vous",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
-          "summary": "ChatGPT et ses rivaux ont déjà avalé tout le texte disponible sur Internet. Un enfant de 4 ans, lui, a absorbé le même volume de données rien qu'en ouvrant les yeux. Le pionnier de l'IA a fait le calcul.",
+          "url": "https://www.01net.com/actualites/meta-muse-est-disponible-en-europe-voici-ce-que-cette-nouvelle-ia-peut-faire-pour-vous.html",
+          "summary": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "6 décembre 2026",
-          "title": "Fini les turbulences en avion ? L’IA s’invite dans le cockpit pour rendre les vols plus agréables",
+          "date": "7 décembre 2026",
+          "title": "Apple aurait un plan pour adopter l’IA sur l’iPhone…sans le révolutionner",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/fini-les-turbulences-en-avion-lia-sinvite-dans-le-cockpit-pour-rendre-les-vols-plus-agreables.html",
-          "summary": "L’intelligence artificielle pourrait permettre de mieux anticiper les turbulences aériennes en analysant les nombreuses données collectées pendant les vols. Si des technologies prometteuses existent déjà, prédire ces phénomènes complexes...",
+          "url": "https://www.01net.com/actualites/apple-aurait-un-plan-pour-adopter-lia-sur-liphone-sans-le-revolutionner.html",
+          "summary": "Afin notamment de préserver le modèle économique de l’App Store, Apple n’envisagerait aucune refonte majeure d’iOS. À la place, l’entreprise à la pomme proposerait un magasin d’applications destiné à l’IA agentique.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "2 décembre 2026",
-          "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-          "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l’on sait.",
+          "date": "7 décembre 2026",
+          "title": "YouTube dit stop à la musique par IA… seulement si vous payez",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/youtube-dit-stop-a-la-musique-par-ia-seulement-si-vous-payez.html",
+          "summary": "Pris en étau entre les investissements massifs de Google dans l'intelligence artificielle et la grogne des créateurs, YouTube Music tente de ménager la chèvre et le chou face à l'essor des morceaux générés par IA. La plateforme dévoile a...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "6 décembre 2026",
-          "title": "J’ai installé macOS dans Windows 11, et c’est étonnement facile",
+          "date": "7 décembre 2026",
+          "title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
           "source": "01net",
-          "url": "https://www.01net.com/astuces/jai-installe-macos-dans-windows-11-et-cest-etonnement-facile.html",
-          "summary": "Utiliser le système d’exploitation d’Apple sans posséder un Mac et sans avoir de connaissances techniques particulières est désormais possible. Une nouvelle application permet d’installer une machine virtuelle de macOS dans Windows 11 en...",
+          "url": "https://www.01net.com/actualites/neurones-vivants-ordinateur-ia.html",
+          "summary": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
