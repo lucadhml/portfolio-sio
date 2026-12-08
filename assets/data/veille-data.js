@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,6 +61,14 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
+          "date": "7 décembre 2026",
+          "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+          "summary": "La faille CVE-2026-145693 dans OWA d’Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d’atténuation officielle.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "21 juillet 2026",
           "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
           "source": "ANSSI",
@@ -77,19 +85,11 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "23 novembre 2026",
-          "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
-          "source": "ANSSI",
-          "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
-          "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "21 janvier 2026",
-          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
-          "source": "CERT-FR",
-          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
-          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
+          "date": "8 décembre 2026",
+          "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+          "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu’aux hyperviseurs.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,35 +118,35 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "7 décembre 2026",
-          "title": "Meta Muse est disponible en Europe : voici ce que cette nouvelle IA peut faire pour vous",
+          "date": "8 décembre 2026",
+          "title": "Cyberattaques dopées à l’IA : le FBI appelle à riposter à « la vitesse des machines »",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/meta-muse-est-disponible-en-europe-voici-ce-que-cette-nouvelle-ia-peut-faire-pour-vous.html",
-          "summary": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité...",
+          "url": "https://www.01net.com/actualites/cyberattaques-dopees-a-lia-le-fbi-appelle-a-riposter-a-la-vitesse-des-machines.html",
+          "summary": "Le FBI a lancé une nouvelle alerte. La police fédérale américaine pointe du doigt les campagnes de cyberattaques assistées par l’intelligence artificielle. Ces attaques animées par l'IA se multiplient ces dernières semaines. Pour empêche...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
           "date": "7 décembre 2026",
-          "title": "Apple aurait un plan pour adopter l’IA sur l’iPhone…sans le révolutionner",
+          "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
+          "summary": "L’agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "8 décembre 2026",
+          "title": "« Plus confortablement sûre » : le cofondateur d’Ethereum s’inquiète pour sa crypto à cause de l’IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/apple-aurait-un-plan-pour-adopter-lia-sur-liphone-sans-le-revolutionner.html",
-          "summary": "Afin notamment de préserver le modèle économique de l’App Store, Apple n’envisagerait aucune refonte majeure d’iOS. À la place, l’entreprise à la pomme proposerait un magasin d’applications destiné à l’IA agentique.",
+          "url": "https://www.01net.com/actualites/plus-confortablement-sure-le-cofondateur-dethereum-sinquiete-pour-sa-crypto-a-cause-de-lia.html",
+          "summary": "Les signatures qui sécurisent Ethereum ne sont « plus confortablement sûres », écrit Vitalik Buterin. Derrière l'aveu, des faiblesses découvertes en testant les modèles encore non publiés d'Anthropic et d'OpenAI, et un plan prévu pour 20...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
           "date": "7 décembre 2026",
-          "title": "YouTube dit stop à la musique par IA… seulement si vous payez",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/youtube-dit-stop-a-la-musique-par-ia-seulement-si-vous-payez.html",
-          "summary": "Pris en étau entre les investissements massifs de Google dans l'intelligence artificielle et la grogne des créateurs, YouTube Music tente de ménager la chèvre et le chou face à l'essor des morceaux générés par IA. La plateforme dévoile a...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "7 décembre 2026",
-          "title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/neurones-vivants-ordinateur-ia.html",
-          "summary": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain.",
+          "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
+          "summary": "Keystone est un projet open source qui se fait passer pour l’AI Key d’Ubiquiti et apporte l’IA locale à UniFi Protect, le tout gratuitement.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
