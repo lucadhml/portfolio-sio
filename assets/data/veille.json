@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -77,19 +77,19 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
+          "date": "8 décembre 2026",
+          "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
+          "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d’Exchange reste sans correctif : voici le récap.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "7 décembre 2026",
           "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
           "source": "IT-Connect",
           "url": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
           "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "8 décembre 2026",
-          "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
-          "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu’aux hyperviseurs.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,35 +118,35 @@
       ],
       "entries": [
         {
-          "date": "8 décembre 2026",
-          "title": "Cyberattaques dopées à l’IA : le FBI appelle à riposter à « la vitesse des machines »",
+          "date": "9 décembre 2026",
+          "title": "Un Français sur cinq : les arnaques font des ravages en France et l’IA risque d’aggraver le problème",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/cyberattaques-dopees-a-lia-le-fbi-appelle-a-riposter-a-la-vitesse-des-machines.html",
-          "summary": "Le FBI a lancé une nouvelle alerte. La police fédérale américaine pointe du doigt les campagnes de cyberattaques assistées par l’intelligence artificielle. Ces attaques animées par l'IA se multiplient ces dernières semaines. Pour empêche...",
+          "url": "https://www.01net.com/actualites/un-francais-sur-cinq-les-arnaques-font-des-ravages-en-france-et-lia-risque-daggraver-le-probleme.html",
+          "summary": "Les escroqueries financières gagnent du terrain en France, au point de concerner désormais plus d'un Français sur cinq. Face à des fraudeurs qui perfectionnent leurs méthodes, notamment grâce à l'intelligence artificielle, l'Autorité des...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "7 décembre 2026",
-          "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
-          "summary": "L’agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe.",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "8 décembre 2026",
-          "title": "« Plus confortablement sûre » : le cofondateur d’Ethereum s’inquiète pour sa crypto à cause de l’IA",
+          "date": "9 décembre 2026",
+          "title": "Anthropic interdit désormais à Claude de casser le chiffrement d’Internet",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/plus-confortablement-sure-le-cofondateur-dethereum-sinquiete-pour-sa-crypto-a-cause-de-lia.html",
-          "summary": "Les signatures qui sécurisent Ethereum ne sont « plus confortablement sûres », écrit Vitalik Buterin. Derrière l'aveu, des faiblesses découvertes en testant les modèles encore non publiés d'Anthropic et d'OpenAI, et un plan prévu pour 20...",
+          "url": "https://www.01net.com/actualites/anthropic-interdit-desormais-a-claude-de-casser-le-chiffrement-dinternet.html",
+          "summary": "Trois jours après avoir reconnu, avec OpenAI, des faiblesses dans la cryptographie qui protège Internet, Anthropic verrouille Claude. La nouvelle interdiction ne prévoit aucune exception, pas même pour les spécialistes que l'entreprise a...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "7 décembre 2026",
-          "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
+          "date": "9 décembre 2026",
+          "title": "Google dévoile Nano Banana 3, l’IA qui veut rendre Photoshop obsolète",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/google-devoile-nano-banana-3-lia-qui-veut-rendre-photoshop-obsolete.html",
+          "summary": "Google a dévoilé Nano Banana 3, son nouveau modèle d’IA qui permet de retoucher des images avec davantage de précision, d’isoler des éléments et de travailler sur des calques distincts. Déployé mondialement dès aujourd’hui, il vient nota...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "9 décembre 2026",
+          "title": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
-          "summary": "Keystone est un projet open source qui se fait passer pour l’AI Key d’Ubiquiti et apporte l’IA locale à UniFi Protect, le tout gratuitement.",
+          "url": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
+          "summary": "Nano Banana 3 est disponible dans Gemini : le modèle d’images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
