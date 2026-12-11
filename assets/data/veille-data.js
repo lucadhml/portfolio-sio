@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,14 +61,6 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "7 décembre 2026",
-          "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
-          "summary": "La faille CVE-2026-145693 dans OWA d’Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d’atténuation officielle.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
           "date": "21 juillet 2026",
           "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
           "source": "ANSSI",
@@ -85,11 +77,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "7 décembre 2026",
-          "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
-          "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.",
+          "date": "23 novembre 2026",
+          "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
+          "source": "ANSSI",
+          "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
+          "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
+          "date": "21 janvier 2026",
+          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
+          "source": "CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
+          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,27 +118,27 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "9 décembre 2026",
-          "title": "Un Français sur cinq : les arnaques font des ravages en France et l’IA risque d’aggraver le problème",
+          "date": "10 décembre 2026",
+          "title": "730 000 cartes bancaires ont été piratées par deux IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/un-francais-sur-cinq-les-arnaques-font-des-ravages-en-france-et-lia-risque-daggraver-le-probleme.html",
-          "summary": "Les escroqueries financières gagnent du terrain en France, au point de concerner désormais plus d'un Français sur cinq. Face à des fraudeurs qui perfectionnent leurs méthodes, notamment grâce à l'intelligence artificielle, l'Autorité des...",
+          "url": "https://www.01net.com/actualites/730-000-cartes-bancaires-ont-ete-piratees-par-deux-ia.html",
+          "summary": "La société de cybersécurité SOCRadar a repéré une attaque qui a permis de récupérer les données de centaines de milliers de cartes bancaires à travers le monde. Cette cyberattaque a été menée avec l'IA générative, le tout pour une somme...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "9 décembre 2026",
-          "title": "Anthropic interdit désormais à Claude de casser le chiffrement d’Internet",
+          "date": "10 décembre 2026",
+          "title": "« Combien de temps pour faire cuire les pâtes ? » : OpenAI révèle le vrai coût de vos demandes nulles à ChatGPT en eau et électricité",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/anthropic-interdit-desormais-a-claude-de-casser-le-chiffrement-dinternet.html",
-          "summary": "Trois jours après avoir reconnu, avec OpenAI, des faiblesses dans la cryptographie qui protège Internet, Anthropic verrouille Claude. La nouvelle interdiction ne prévoit aucune exception, pas même pour les spécialistes que l'entreprise a...",
+          "url": "https://www.01net.com/actualites/consommation-questions-chatgpt.html",
+          "summary": "OpenAI a dévoilé des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT. Une publication qui permet de mieux mesurer les ressources nécessaires au fonctionnement de son chatbot.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "9 décembre 2026",
-          "title": "Google dévoile Nano Banana 3, l’IA qui veut rendre Photoshop obsolète",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/google-devoile-nano-banana-3-lia-qui-veut-rendre-photoshop-obsolete.html",
-          "summary": "Google a dévoilé Nano Banana 3, son nouveau modèle d’IA qui permet de retoucher des images avec davantage de précision, d’isoler des éléments et de travailler sur des calques distincts. Déployé mondialement dès aujourd’hui, il vient nota...",
+          "date": "10 décembre 2026",
+          "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
+          "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
