@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,6 +61,14 @@
       ],
       "entries": [
         {
+          "date": "11 décembre 2026",
+          "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
+          "summary": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "21 juillet 2026",
           "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
           "source": "ANSSI",
@@ -69,11 +77,11 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "8 décembre 2026",
-          "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+          "date": "11 décembre 2026",
+          "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
-          "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d’Exchange reste sans correctif : voici le récap.",
+          "url": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
+          "summary": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d’Apache permet d’exécuter du code à distance. Voici comment vous protéger.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
@@ -82,14 +90,6 @@
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "21 janvier 2026",
-          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
-          "source": "CERT-FR",
-          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
-          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,19 +118,19 @@
       ],
       "entries": [
         {
+          "date": "11 décembre 2026",
+          "title": "Cette fonctionnalité de ChatGPT disparaît aujourd’hui, et Gemini fait pareil dans six jours",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/cette-fonctionnalite-de-chatgpt-disparait-aujourdhui-et-gemini-fait-pareil-dans-six-jours.html",
+          "summary": "Les GPT personnalisés de ChatGPT tirent leur révérence ce 11 décembre. OpenAI les remplace par des plugins, mais tout ne passera pas d'un format à l'autre.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
           "date": "10 décembre 2026",
           "title": "730 000 cartes bancaires ont été piratées par deux IA",
           "source": "01net",
           "url": "https://www.01net.com/actualites/730-000-cartes-bancaires-ont-ete-piratees-par-deux-ia.html",
           "summary": "La société de cybersécurité SOCRadar a repéré une attaque qui a permis de récupérer les données de centaines de milliers de cartes bancaires à travers le monde. Cette cyberattaque a été menée avec l'IA générative, le tout pour une somme...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "10 décembre 2026",
-          "title": "« Combien de temps pour faire cuire les pâtes ? » : OpenAI révèle le vrai coût de vos demandes nulles à ChatGPT en eau et électricité",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/consommation-questions-chatgpt.html",
-          "summary": "OpenAI a dévoilé des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT. Une publication qui permet de mieux mesurer les ressources nécessaires au fonctionnement de son chatbot.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -142,11 +142,11 @@
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "9 décembre 2026",
-          "title": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
-          "summary": "Nano Banana 3 est disponible dans Gemini : le modèle d’images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG.",
+          "date": "11 décembre 2026",
+          "title": "Anthropic ajoute 2 nouveautés majeures à Claude",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/anthropic-ajoute-2-nouveautes-majeures-a-claude.html",
+          "summary": "Un agent qui avance sur vos dossiers pendant que vous dormez, puis une vitrine d'applications à copier en un clic : Anthropic vient d'enchaîner deux lancements coup sur coup. La France, elle, reste sur le quai.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
