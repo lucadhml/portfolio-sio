@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -134,19 +134,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
+          "date": "13 décembre 2026",
+          "title": "L’armée française a fait voler une IA dans un avion de chasse, voici à quoi elle sert vraiment",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/larmee-francaise-a-fait-voler-une-ia-dans-un-avion-de-chasse-voici-a-quoi-elle-sert-vraiment.html",
+          "summary": "L'armée de l'Air et de l'Espace a testé le 8 décembre un logiciel d'intelligence artificielle conçu par Thales à bord d'un Mirage 2000D. Il ne pilote pas l'avion, mais aide l'équipage à trouver le chemin le plus sûr au-dessus d'un territ...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
           "date": "10 décembre 2026",
           "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
           "source": "IT-Connect",
           "url": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
           "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code.",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "11 décembre 2026",
-          "title": "Anthropic ajoute 2 nouveautés majeures à Claude",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/anthropic-ajoute-2-nouveautes-majeures-a-claude.html",
-          "summary": "Un agent qui avance sur vos dossiers pendant que vous dormez, puis une vitrine d'applications à copier en un clic : Anthropic vient d'enchaîner deux lancements coup sur coup. La France, elle, reste sur le quai.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
