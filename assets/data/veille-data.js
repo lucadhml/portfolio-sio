@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -118,27 +118,27 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "11 décembre 2026",
-          "title": "Cette fonctionnalité de ChatGPT disparaît aujourd’hui, et Gemini fait pareil dans six jours",
+          "date": "14 décembre 2026",
+          "title": "OpenAI annonce un nouveau ChatGPT pour faire oublier le fiasco du précédent",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/cette-fonctionnalite-de-chatgpt-disparait-aujourdhui-et-gemini-fait-pareil-dans-six-jours.html",
-          "summary": "Les GPT personnalisés de ChatGPT tirent leur révérence ce 11 décembre. OpenAI les remplace par des plugins, mais tout ne passera pas d'un format à l'autre.",
+          "url": "https://www.01net.com/actualites/openai-annonce-nouveau-chatgpt-faire-oublier-fiasco-precedent.html",
+          "summary": "OpenAI vient de lancer GPT-6.3 Astra, une toute nouvelle version de ChatGPT. Cette itération est taillée pour comprendre et interpréter les vidéos. L’IA peut aussi travailler seule pendant des heures. Tout n’est cependant pas rose. Selon...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "12 décembre 2026",
-          "title": "Fini les appels pénibles : ChatGPT pourrait bientôt téléphoner à votre place",
+          "date": "14 décembre 2026",
+          "title": "« Ce que vous dites n’est pas cohérent » : ChatGPT détecte des signes d’AVC dans une conversation et évite le pire à un utilisateur",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/fini-les-appels-penibles-chatgpt-pourrait-bientot-telephoner-a-votre-place.html",
-          "summary": "OpenAI teste une nouvelle fonctionnalité permettant à ChatGPT Dot de passer des appels téléphoniques à la place de l'utilisateur. Une capacité qui pourrait notamment servir à prendre des rendez-vous ou à vérifier la disponibilité d’un pr...",
+          "url": "https://www.01net.com/actualites/ce-que-vous-dites-nest-pas-coherent-chatgpt-detecte-des-signes-davc-dans-une-conversation-et-evite-le-pire-a-un-utilisateur.html",
+          "summary": "Un homme de 60 ans qui discutait de sujets informatiques avec ChatGPT a été alerté par l'IA sur un possible problème neurologique. Il a suivi son conseil d'appeler les secours et a finalement été diagnostiqué d'un accident ischémique tra...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "13 décembre 2026",
-          "title": "L’armée française a fait voler une IA dans un avion de chasse, voici à quoi elle sert vraiment",
+          "date": "14 décembre 2026",
+          "title": "Pourquoi OpenAI doit continuer de sortir de nouvelles IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/larmee-francaise-a-fait-voler-une-ia-dans-un-avion-de-chasse-voici-a-quoi-elle-sert-vraiment.html",
-          "summary": "L'armée de l'Air et de l'Espace a testé le 8 décembre un logiciel d'intelligence artificielle conçu par Thales à bord d'un Mirage 2000D. Il ne pilote pas l'avion, mais aide l'équipage à trouver le chemin le plus sûr au-dessus d'un territ...",
+          "url": "https://www.01net.com/actualites/pourquoi-openai-doit-continuer-de-sortir-de-nouvelles-ia.html",
+          "summary": "OpenAI a un problème : ses finances dépendent trop de la sortie de ses nouveaux modèles d'IA. C'est d'ailleurs la raison pour laquelle l'entreprise a lancé GPT-6.3 Astra la semaine dernière, quelques semaines après un GPT-6.2 qui a déçu.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
