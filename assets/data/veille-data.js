@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,14 +61,6 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "11 décembre 2026",
-          "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
-          "summary": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
           "date": "21 juillet 2026",
           "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
           "source": "ANSSI",
@@ -90,6 +82,14 @@ window.VEILLE_DATA = {
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
+          "date": "21 janvier 2026",
+          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
+          "source": "CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
+          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,35 +118,35 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "14 décembre 2026",
-          "title": "OpenAI annonce un nouveau ChatGPT pour faire oublier le fiasco du précédent",
+          "date": "15 décembre 2026",
+          "title": "De la parole aux actes : ChatGPT pilote désormais votre Mac à la voix, en temps réel",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/openai-annonce-nouveau-chatgpt-faire-oublier-fiasco-precedent.html",
-          "summary": "OpenAI vient de lancer GPT-6.3 Astra, une toute nouvelle version de ChatGPT. Cette itération est taillée pour comprendre et interpréter les vidéos. L’IA peut aussi travailler seule pendant des heures. Tout n’est cependant pas rose. Selon...",
+          "url": "https://www.01net.com/actualites/de-la-parole-aux-actes-chatgpt-pilote-desormais-votre-mac-a-la-voix-en-temps-reel.html",
+          "summary": "OpenAI lance Skydive, une nouvelle fonctionnalité de l'application ChatGPT pour Mac. L'assistant voit votre écran en direct, puis clique, tape et navigue dans vos applications pendant que vous lui parlez. En France et en Belgique, seuls...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "14 décembre 2026",
-          "title": "« Ce que vous dites n’est pas cohérent » : ChatGPT détecte des signes d’AVC dans une conversation et évite le pire à un utilisateur",
+          "date": "15 décembre 2026",
+          "title": "« J’ai perdu confiance » : un ingénieur de Google démissionne et alerte sur l’IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/ce-que-vous-dites-nest-pas-coherent-chatgpt-detecte-des-signes-davc-dans-une-conversation-et-evite-le-pire-a-un-utilisateur.html",
-          "summary": "Un homme de 60 ans qui discutait de sujets informatiques avec ChatGPT a été alerté par l'IA sur un possible problème neurologique. Il a suivi son conseil d'appeler les secours et a finalement été diagnostiqué d'un accident ischémique tra...",
+          "url": "https://www.01net.com/actualites/jai-perdu-confiance-un-ingenieur-de-google-demissionne-et-alerte-sur-lia.html",
+          "summary": "Quatorze ans chez Google, presque tous passés sur Google Traduction, et une lettre ouverte pour solde de tout compte. Jeff Klingner accuse son ex-employeur d'avoir renié sa promesse de 2018 sur les armes autonomes.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "14 décembre 2026",
-          "title": "Pourquoi OpenAI doit continuer de sortir de nouvelles IA",
+          "date": "15 décembre 2026",
+          "title": "Apple préparerait une mise à jour majeure de ses serveurs : Siri AI pourrait enfin décoller",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/pourquoi-openai-doit-continuer-de-sortir-de-nouvelles-ia.html",
-          "summary": "OpenAI a un problème : ses finances dépendent trop de la sortie de ses nouveaux modèles d'IA. C'est d'ailleurs la raison pour laquelle l'entreprise a lancé GPT-6.3 Astra la semaine dernière, quelques semaines après un GPT-6.2 qui a déçu.",
+          "url": "https://www.01net.com/actualites/apple-preparerait-une-mise-a-jour-majeure-de-ses-serveurs-siri-ia-pourrait-enfin-decoller.html",
+          "summary": "Apple préparerait le remplacement des puces M2 Ultra de ses serveurs Private Cloud Compute par des modèles plus performants dès 2027. Cette mise à niveau pourrait améliorer les performances de Siri et d’Apple Intelligence, tout en permet...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "10 décembre 2026",
-          "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
-          "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code.",
+          "date": "15 décembre 2026",
+          "title": "Google lance son agent Gemini gratuit : voici ce qu’il sait déjà faire à votre place",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/google-lance-agent-gemini-gratuit-voici-ce-quil-sait-deja-faire-a-votre-place.html",
+          "summary": "Google déploie gratuitement son agent Gemini qui est capable de gérer vos tâches quotidiennes en arrière-plan. Ce nouvel agent est accessible dès aujourd'hui dans quatre pays.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
