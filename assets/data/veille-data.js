@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -77,19 +77,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
+          "date": "17 décembre 2026",
+          "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+          "summary": "Oracle24Shell (CVE-2026-127507) permet d’exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s’en protéger.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "23 novembre 2026",
           "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "21 janvier 2026",
-          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
-          "source": "CERT-FR",
-          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
-          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -126,27 +126,27 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "16 décembre 2026",
-          "title": "ChatGPT Dots peut désormais recevoir des mails, comme un véritable collègue de travail",
+          "date": "17 décembre 2026",
+          "title": "Une IA devine le code PIN d’un smartphone sans voir l’écran, mais un détail cloche",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/chatgpt-dots-peut-desormais-recevoir-des-mails-comme-un-veritable-collegue-de-travail.html",
-          "summary": "OpenAI permet désormais à chaque ChatGPT Dot de disposer de sa propre adresse e-mail @dotmail.com, afin notamment de recevoir des instructions, de transférer des messages ou de participer à des conversations.",
+          "url": "https://www.01net.com/actualites/gpt-6-3-astra-devine-code-pin-smartphone-sans-voir-ecran.html",
+          "summary": "Quatre fois sur cinq, GPT-6.3 Astra aurait réussi à deviner le code PIN à quatre chiffres d'un smartphone simplement en regardant une vidéo où l'écran reste caché. Cette démonstration a été faite par la start-up Intelligence, qui vient d...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "17 décembre 2026",
+          "title": "Muse : l’IA de Meta sait désormais créer des images et des vidéos",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/muse-ia-meta-video-image-generation.html",
+          "summary": "À quelques jours des fêtes de fin d’année, Meta muscle son agent grand public Muse avec la génération d’images et de vidéos. Derrière cette mise à jour signée Superintelligence Labs se cache un objectif clair : donner aux utilisateurs de...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
           "date": "16 décembre 2026",
-          "title": "Google dévoile une IA capable de transformer un air fredonné en chanson",
+          "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/google-devoile-une-ia-capable-de-transformer-un-air-fredonne-en-chanson.html",
-          "summary": "Google vient de dévoiler Lyria 4, son modèle d’intelligence artificielle le plus avancé dédié à la création musicale. Il est capable de générer un morceau entier à partir d’une mélodie que vous fredonnez.",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "16 décembre 2026",
-          "title": "Acheter des millions de livres pour les détruire : le plan machiavélique de Meta pour son IA",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/meta-a-achete-scanne-et-detruit-des-millions-de-livres-pour-entrainer-son-ia.html",
-          "summary": "Des documents judiciaires récemment dévoilés révèlent que Meta a lancé une opération d'envergure consistant à acheter, numériser puis détruire plusieurs millions de livres physiques. Ce virage analogique soudain vise à alimenter son inte...",
+          "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
+          "summary": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de dia...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
