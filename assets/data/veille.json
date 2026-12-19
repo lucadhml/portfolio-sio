@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -127,10 +127,18 @@
         },
         {
           "date": "18 décembre 2026",
-          "title": "Le premier appareil ChatGPT aurait pris du retard, voici les dernières fuites",
+          "title": "« Tout refus aura des conséquences » : un éditeur de jeux vidéo oblige ses salariés à utiliser l’IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/le-premier-appareil-chatgpt-aurait-pris-du-retard-voici-les-dernieres-fuites.html",
-          "summary": "Le premier appareil conçu par OpenAI et Jony Ive ne sera pas présenté avant mars ou avril 2027, selon The Information. Le projet aurait pris du retard en raison de difficultés d'approvisionnement.",
+          "url": "https://www.01net.com/actualites/tout-refus-aura-des-consequences-un-editeur-de-jeux-video-oblige-ses-salaries-a-utiliser-lia.html",
+          "summary": "Paradox Interactive impose désormais l’utilisation de l’intelligence artificielle générative à ses employés, précisant que tout refus pourrait avoir des conséquences. Face aux critiques, l’éditeur a reconnu un vocabulaire « inutilement a...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "18 décembre 2026",
+          "title": "ChatGPT Dots débarque déjà sur l’Apple Watch, deux semaines après son arrivée en France",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
+          "summary": "Messages et appels vocaux au poignet, lumières, alarmes et contacts pilotés d'une phrase : l'agent personnel de ChatGPT s'installe au cœur de l'iPhone. Le Siri façon agent, lui, se fait toujours attendre.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -139,14 +147,6 @@
           "source": "01net",
           "url": "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
           "summary": "En deux mois, des agents IA de Claude ont fait remonter des dizaines de milliers d’hypothèses biologiques. Anthropic met aujourd'hui jusqu'à 100 millions de dollars sur la table pour payer des chercheurs chargés de vérifier ces idées en...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "18 décembre 2026",
-          "title": "« Nous faisons bouillir la grenouille » : pourquoi le chef de l’IA de Microsoft craint un basculement en 2027",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/nous-faisons-bouillir-grenouille-pourquoi-chef-ia-microsoft-craint-basculement-en-2027.html",
-          "summary": "Mustafa Suleyman, le patron de l'IA chez Microsoft, s’inquiète de la vitesse à laquelle progressent les modèles d’intelligence artificielle. Il compare les humains à des grenouilles dans de l’eau qui chauffe et qui ne se rendent pas comp...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
