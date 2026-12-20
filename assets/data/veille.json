@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -143,10 +143,10 @@
         },
         {
           "date": "18 décembre 2026",
-          "title": "Claude a formulé des dizaines de milliers d’hypothèses biologiques : Anthropic paie jusqu’à 100 millions de dollars pour les vérifier",
+          "title": "Des utilisateurs de Facebook accusés de crimes graves : l’IA fait encore n’importe quoi",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
-          "summary": "En deux mois, des agents IA de Claude ont fait remonter des dizaines de milliers d’hypothèses biologiques. Anthropic met aujourd'hui jusqu'à 100 millions de dollars sur la table pour payer des chercheurs chargés de vérifier ces idées en...",
+          "url": "https://www.01net.com/actualites/des-utilisateurs-de-facebook-accuses-de-crimes-graves-lia-fait-encore-nimporte-quoi.html",
+          "summary": "Les témoignages se multiplient en ligne : des utilisateurs de Facebook se sont retrouvés avec un compte banni pour des faits impliquant des mineurs. Les personnes concernées ne parviennent pas à contacter Meta pour contester ces accusati...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
