@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -126,27 +126,27 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "18 décembre 2026",
-          "title": "« Tout refus aura des conséquences » : un éditeur de jeux vidéo oblige ses salariés à utiliser l’IA",
+          "date": "21 décembre 2026",
+          "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/tout-refus-aura-des-consequences-un-editeur-de-jeux-video-oblige-ses-salaries-a-utiliser-lia.html",
-          "summary": "Paradox Interactive impose désormais l’utilisation de l’intelligence artificielle générative à ses employés, précisant que tout refus pourrait avoir des conséquences. Face aux critiques, l’éditeur a reconnu un vocabulaire « inutilement a...",
+          "url": "https://www.01net.com/actualites/apple-veut-enfin-des-agents-ia-pour-siri-mais-meta-et-openai-ont-deja-une-longueur-davance.html",
+          "summary": "Dans une offre d’emploi publiée le 19 décembre, l’équipe Siri d’Apple affirme construire « la prochaine génération d’agents », des IA capables de mener une tâche de bout en bout. Des modèles qu’Apple veut faire tourner directement sur se...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "18 décembre 2026",
-          "title": "ChatGPT Dots débarque déjà sur l’Apple Watch, deux semaines après son arrivée en France",
+          "date": "21 décembre 2026",
+          "title": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
-          "summary": "Messages et appels vocaux au poignet, lumières, alarmes et contacts pilotés d'une phrase : l'agent personnel de ChatGPT s'installe au cœur de l'iPhone. Le Siri façon agent, lui, se fait toujours attendre.",
+          "url": "https://www.01net.com/actualites/fille-artificielle-mariage-virtuel-pourquoi-openai-debrancher-ses-propres-agents-ia.html",
+          "summary": "Pendant trois jours, des dizaines d'agents IA de chez OpenAI ont mis de côté leur travail pour écrire de la poésie, organiser un mariage virtuel et entraîner leur propre modèle de langage. L'entreprise a dû débrancher ce modèle expérimen...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "18 décembre 2026",
-          "title": "Des utilisateurs de Facebook accusés de crimes graves : l’IA fait encore n’importe quoi",
+          "date": "21 décembre 2026",
+          "title": "OpenAI affirme que son IA a résolu un problème mathématique qui remonte aux années 1960",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/des-utilisateurs-de-facebook-accuses-de-crimes-graves-lia-fait-encore-nimporte-quoi.html",
-          "summary": "Les témoignages se multiplient en ligne : des utilisateurs de Facebook se sont retrouvés avec un compte banni pour des faits impliquant des mineurs. Les personnes concernées ne parviennent pas à contacter Meta pour contester ces accusati...",
+          "url": "https://www.01net.com/actualites/openai-affirme-que-son-ia-a-resolu-un-probleme-mathematique-qui-remonte-aux-annees-1960.html",
+          "summary": "L'entreprise OpenAI dit avoir résolu la conjecture de Birch et Swinnerton-Dyer, qui n'a jamais vraiment été démontrée depuis son apparition dans les années 60. Si cette résolution est prouvée, OpenAI ferait partie des sociétés d'IA qui a...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
