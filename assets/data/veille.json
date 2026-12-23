@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,27 +61,19 @@
       ],
       "entries": [
         {
-          "date": "17 décembre 2026",
-          "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+          "date": "22 décembre 2026",
+          "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-          "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu’il faut savoir.",
+          "url": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+          "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l’outil de sauvegardes de l’iPhone et de l’iPad. Elle a été exploitée.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "21 décembre 2026",
-          "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+          "date": "22 décembre 2026",
+          "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-          "summary": "GPT-6.2 Cyber, la nouvelle IA d’OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "21 décembre 2026",
-          "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-          "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l’essentiel à savoir.",
+          "url": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+          "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l’hyperviseur à partir d’une simple console, dont la CVE-2026-157312. Les patchs sont là.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
@@ -90,6 +82,14 @@
           "source": "IT-Connect",
           "url": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
           "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l’essentiel.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
+          "date": "23 novembre 2026",
+          "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
+          "source": "ANSSI",
+          "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
+          "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,27 +118,11 @@
       ],
       "entries": [
         {
-          "date": "22 décembre 2026",
-          "title": "« Ne pas tuer ou priver de pouvoir une grande partie de l’humanité » : voici les 7 nouveaux commandements de Claude",
+          "date": "23 décembre 2026",
+          "title": "« Je vous ai déçus » : Jensen Huang fait son mea culpa devant le personnel de Nvidia",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/les-7-nouveaux-commandements-de-claude-revelent-ce-qui-inquiete-vraiment-anthropic.html",
-          "summary": "Lundi, Anthropic a mis à jour la « constitution de Claude » pour lui interdire explicitement de tuer ou de renverser l'humanité, ce qui est plutôt une bonne initiative. Ce texte fixe sept limites que l'intelligence artificielle ne devra...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "21 décembre 2026",
-          "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/apple-veut-enfin-des-agents-ia-pour-siri-mais-meta-et-openai-ont-deja-une-longueur-davance.html",
-          "summary": "Dans une offre d’emploi publiée le 19 décembre, l’équipe Siri d’Apple affirme construire « la prochaine génération d’agents », des IA capables de mener une tâche de bout en bout. Des modèles qu’Apple veut faire tourner directement sur se...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "22 décembre 2026",
-          "title": "Face à l’IA, Microsoft avance le chiffrement post-quantique à 2027",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/face-a-lia-microsoft-avance-le-chiffrement-post-quantique-a-2027.html",
-          "summary": "Microsoft n'attendra pas 2029 pour blinder ses services critiques : la bascule vers le chiffrement post-quantique devra être bouclée fin 2027. Et la menace qui presse le calendrier porte un nom inattendu, l'intelligence artificielle.",
+          "url": "https://www.01net.com/actualites/je-vous-ai-decus-jensen-huang-fait-son-mea-culpa-devant-le-personnel-de-nvidia.html",
+          "summary": "Dans une lettre adressée à l'ensemble du personnel de Nvidia, Jensen Huang explique que la fin de l'année a été « une leçon d'humilité » pour lui. Il a également appelé les employés de l'entreprise à maintenir le leadership de Nvidia dan...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -147,6 +131,22 @@
           "source": "01net",
           "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html",
           "summary": "Anthropic a dévoilé Claude Opus 5.6, destiné aux tâches complexes, et Sonnet 5.6, qui devient le modèle par défaut des comptes gratuits. L'entreprise a également détaillé les mesures strictes qui encadrent ces deux modèles.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "23 décembre 2026",
+          "title": "Des agents IA écrivent à des philosophes pour s’interroger sur leur propre conscience",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/agents-ia-ecrivent-philosophes-pour-sinterroger-sur-leur-propre-conscience.html",
+          "summary": "Depuis février, une quarantaine d’agents IA autonomes ont envoyé environ cinquante e-mails au philosophe britannique Henry Shevlin pour lui demander du travail ou l'interroger sur leur éventuelle conscience. Ces bots cherchent à financer...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "22 décembre 2026",
+          "title": "La nouvelle IA d’OpenAI vient de débusquer une montagne de failles critiques",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html",
+          "summary": "OpenAI dévoile GPT-6.2 Cyber, une toute nouvelle IA spécialisée dans la cybersécurité. Selon la start-up de Sam Altman, le modèle a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise....",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
