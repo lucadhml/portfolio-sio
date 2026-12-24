@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -77,19 +77,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "22 décembre 2026",
-          "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
-          "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l’essentiel.",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
           "date": "23 novembre 2026",
           "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
           "source": "ANSSI",
           "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
           "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
+          "date": "21 janvier 2026",
+          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
+          "source": "CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
+          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,19 +118,19 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "23 décembre 2026",
-          "title": "« Je vous ai déçus » : Jensen Huang fait son mea culpa devant le personnel de Nvidia",
+          "date": "24 décembre 2026",
+          "title": "Alors qu’Anthropic restreint l’accès à Claude, Mistral ouvre grand les portes de l’IA aux scientifiques",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/je-vous-ai-decus-jensen-huang-fait-son-mea-culpa-devant-le-personnel-de-nvidia.html",
-          "summary": "Dans une lettre adressée à l'ensemble du personnel de Nvidia, Jensen Huang explique que la fin de l'année a été « une leçon d'humilité » pour lui. Il a également appelé les employés de l'entreprise à maintenir le leadership de Nvidia dan...",
+          "url": "https://www.01net.com/actualites/alors-quanthropic-restreint-lacces-a-claude-mistral-ouvre-grand-les-portes-de-lia-aux-scientifiques.html",
+          "summary": "Alors qu’Anthropic restreint l’accès à certaines capacités de Claude Opus 5.6 pour les scientifiques, Mistral prend le contre-pied avec la création d'un groupe de chercheurs baptisé Mistral Discovery. L’entreprise française veut leur per...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "22 décembre 2026",
-          "title": "Anthropic lance deux nouvelles IA, Claude Opus 5.6 et Sonnet 5.6 : quelles sont les nouveautés ?",
+          "date": "24 décembre 2026",
+          "title": "Joyeux Noël avec Claude : Anthropic fait un beau cadeau de fin d’année aux utilisateurs de son IA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html",
-          "summary": "Anthropic a dévoilé Claude Opus 5.6, destiné aux tâches complexes, et Sonnet 5.6, qui devient le modèle par défaut des comptes gratuits. L'entreprise a également détaillé les mesures strictes qui encadrent ces deux modèles.",
+          "url": "https://www.01net.com/actualites/joyeux-noel-avec-claude-anthropic-fait-un-beau-cadeau-de-fin-dannee-aux-utilisateurs-de-son-ia.html",
+          "summary": "Pour les fêtes de fin d’année, Anthropic double temporairement les quotas d’utilisation de Claude pour les abonnés de ses offres payantes, du 21 décembre au 3 janvier. Une opération qui ne concerne toutefois pas tous les utilisateurs et...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -142,11 +142,11 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "22 décembre 2026",
-          "title": "La nouvelle IA d’OpenAI vient de débusquer une montagne de failles critiques",
+          "date": "24 décembre 2026",
+          "title": "Avec Claude, vous n’avez plus besoin d’entrer votre mot de passe sur Mac et iPhone",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html",
-          "summary": "OpenAI dévoile GPT-6.2 Cyber, une toute nouvelle IA spécialisée dans la cybersécurité. Selon la start-up de Sam Altman, le modèle a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise....",
+          "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
+          "summary": "Anthropic lance en bêta une fonction sur iPhone et Mac qui permet à Claude d'utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter sur les sites. Le chatbot n'a plus besoin d'attendre que vous lui donniez les identi...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
