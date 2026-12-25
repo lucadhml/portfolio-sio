@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -134,19 +134,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "23 décembre 2026",
-          "title": "Des agents IA écrivent à des philosophes pour s’interroger sur leur propre conscience",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/agents-ia-ecrivent-philosophes-pour-sinterroger-sur-leur-propre-conscience.html",
-          "summary": "Depuis février, une quarantaine d’agents IA autonomes ont envoyé environ cinquante e-mails au philosophe britannique Henry Shevlin pour lui demander du travail ou l'interroger sur leur éventuelle conscience. Ces bots cherchent à financer...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
           "date": "24 décembre 2026",
           "title": "Avec Claude, vous n’avez plus besoin d’entrer votre mot de passe sur Mac et iPhone",
           "source": "01net",
           "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
           "summary": "Anthropic lance en bêta une fonction sur iPhone et Mac qui permet à Claude d'utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter sur les sites. Le chatbot n'a plus besoin d'attendre que vous lui donniez les identi...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "24 décembre 2026",
+          "title": "« Les films coûtent très cher » : Marvel envisage d’utiliser l’IA pour les prochains Avengers",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/les-films-coutent-tres-cher-marvel-envisage-dutiliser-lia-pour-les-prochains-avengers.html",
+          "summary": "Dans une interview, le président de Marvel Studios Kevin Feige a abordé la question de l'arrivée de l'IA dans le cinéma. Pour lui, c'est « inévitable » et son studio l'envisage pour gagner en efficacité et donc réaliser de nouveaux films...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
