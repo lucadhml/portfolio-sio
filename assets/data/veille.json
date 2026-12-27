@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,11 +61,11 @@
       ],
       "entries": [
         {
-          "date": "22 décembre 2026",
-          "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+          "date": "27 décembre 2026",
+          "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-          "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l’hyperviseur à partir d’une simple console, dont la CVE-2026-157312. Les patchs sont là.",
+          "url": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+          "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
@@ -85,11 +85,11 @@
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "23 décembre 2026",
-          "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+          "date": "27 décembre 2026",
+          "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
           "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-          "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.",
+          "url": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+          "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l’administrateur. Voici les versions à installer.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -118,35 +118,35 @@
       ],
       "entries": [
         {
-          "date": "24 décembre 2026",
-          "title": "Alors qu’Anthropic restreint l’accès à Claude, Mistral ouvre grand les portes de l’IA aux scientifiques",
+          "date": "27 décembre 2026",
+          "title": "Test du MSI EdgeMesa N AI+ : fuyez Claude et ChatGPT, avoir son IA locale est la seule solution sûre",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/alors-quanthropic-restreint-lacces-a-claude-mistral-ouvre-grand-les-portes-de-lia-aux-scientifiques.html",
-          "summary": "Alors qu’Anthropic restreint l’accès à certaines capacités de Claude Opus 5.6 pour les scientifiques, Mistral prend le contre-pied avec la création d'un groupe de chercheurs baptisé Mistral Discovery. L’entreprise française veut leur per...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "24 décembre 2026",
-          "title": "Joyeux Noël avec Claude : Anthropic fait un beau cadeau de fin d’année aux utilisateurs de son IA",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/joyeux-noel-avec-claude-anthropic-fait-un-beau-cadeau-de-fin-dannee-aux-utilisateurs-de-son-ia.html",
-          "summary": "Pour les fêtes de fin d’année, Anthropic double temporairement les quotas d’utilisation de Claude pour les abonnés de ses offres payantes, du 21 décembre au 3 janvier. Une opération qui ne concerne toutefois pas tous les utilisateurs et...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "24 décembre 2026",
-          "title": "Avec Claude, vous n’avez plus besoin d’entrer votre mot de passe sur Mac et iPhone",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
-          "summary": "Anthropic lance en bêta une fonction sur iPhone et Mac qui permet à Claude d'utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter sur les sites. Le chatbot n'a plus besoin d'attendre que vous lui donniez les identi...",
+          "url": "https://www.01net.com/tests/test-msi-edgemesa-n-ai-plus-avis-spark.html",
+          "summary": "Notre test du MSI EdgeMesa N AI+, propulsé par le RTX Spark et dédié à l'intelligence artificielle, nous a montré à quel point les services IA en ligne comme Claude, ChatGPT ou Gemini sont un aspirateur à données à fuir comme la peste.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
           "date": "26 décembre 2026",
-          "title": "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
+          "title": "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d’y aller !",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
-          "summary": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication.",
+          "url": "https://www.01net.com/actualites/revelation-choc-chez-openai-un-salarie-a-encourage-le-mariage-de-deux-ia-il-a-meme-promis-dy-aller.html",
+          "summary": "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la n...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "27 décembre 2026",
+          "title": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html",
+          "summary": "L'année à venir s'annonce pleine de défis pour le monde de la cybersécurité. Les experts interrogés par 01net dessinent une année 2027 sous tension, qui sera marquée par l'IA, les arnaques personnalisées et des attaques à répétition sur...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "26 décembre 2026",
+          "title": "Le pape remet l’IA au menu de Noël, sept mois jour pour jour après lui avoir consacré une encyclique",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/le-pape-remet-lia-au-menu-de-noel-sept-mois-jour-pour-jour-apres-lui-avoir-consacre-une-encyclique.html",
+          "summary": "À Noël, Léon XIV n'a nommé l'IA qu'une fois, dans une basilique qui a choisi une IA pour traduire ses messes en 60 langues.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
