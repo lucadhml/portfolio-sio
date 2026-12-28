@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -61,6 +61,14 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
+          "date": "28 décembre 2026",
+          "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+          "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d’accéder à une application protégée, sans compte. Voici les versions à installer.",
+          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
+        },
+        {
           "date": "27 décembre 2026",
           "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
           "source": "IT-Connect",
@@ -82,14 +90,6 @@ window.VEILLE_DATA = {
           "source": "CERT-FR",
           "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
           "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
-          "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
-        },
-        {
-          "date": "27 décembre 2026",
-          "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
-          "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l’administrateur. Voici les versions à installer.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -135,18 +135,18 @@ window.VEILLE_DATA = {
         },
         {
           "date": "27 décembre 2026",
-          "title": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html",
-          "summary": "L'année à venir s'annonce pleine de défis pour le monde de la cybersécurité. Les experts interrogés par 01net dessinent une année 2027 sous tension, qui sera marquée par l'IA, les arnaques personnalisées et des attaques à répétition sur...",
+          "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+          "summary": "Anomaly, l’équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l’on sait.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "26 décembre 2026",
-          "title": "Le pape remet l’IA au menu de Noël, sept mois jour pour jour après lui avoir consacré une encyclique",
+          "date": "28 décembre 2026",
+          "title": "Un détail passé inaperçu depuis 1968 : Claude découvre un étrange éclair sur une photo de la NASA",
           "source": "01net",
-          "url": "https://www.01net.com/actualites/le-pape-remet-lia-au-menu-de-noel-sept-mois-jour-pour-jour-apres-lui-avoir-consacre-une-encyclique.html",
-          "summary": "À Noël, Léon XIV n'a nommé l'IA qu'une fois, dans une basilique qui a choisi une IA pour traduire ses messes en 60 langues.",
+          "url": "https://www.01net.com/actualites/un-detail-passe-inapercu-depuis-1968-claude-decouvre-un-etrange-eclair-sur-une-photo-de-la-nasa.html",
+          "summary": "On doit à Apollo 8 le « Lever de Terre », l'une des images les plus célèbres du XXe siècle. Celle que l'équipage a prise trois jours plus tard était tout aussi publique, et personne n'y avait rien remarqué.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
