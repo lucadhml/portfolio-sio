@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -118,19 +118,19 @@ window.VEILLE_DATA = {
       ],
       "entries": [
         {
-          "date": "27 décembre 2026",
-          "title": "Test du MSI EdgeMesa N AI+ : fuyez Claude et ChatGPT, avoir son IA locale est la seule solution sûre",
+          "date": "29 décembre 2026",
+          "title": "Google lance Antigravity sur Android et iOS, mais l’application n’est pas disponible partout",
           "source": "01net",
-          "url": "https://www.01net.com/tests/test-msi-edgemesa-n-ai-plus-avis-spark.html",
-          "summary": "Notre test du MSI EdgeMesa N AI+, propulsé par le RTX Spark et dédié à l'intelligence artificielle, nous a montré à quel point les services IA en ligne comme Claude, ChatGPT ou Gemini sont un aspirateur à données à fuir comme la peste.",
+          "url": "https://www.01net.com/actualites/google-lance-antigravity-sur-android-et-ios-mais-lapplication-nest-pas-disponible-partout.html",
+          "summary": "Google lance Antigravity sur Android et iOS, une application permettant de piloter ses agents d'intelligence artificielle depuis un smartphone. Si elle promet davantage de flexibilité aux développeurs, les utilisateurs français ne pourro...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
-          "date": "26 décembre 2026",
-          "title": "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d’y aller !",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/revelation-choc-chez-openai-un-salarie-a-encourage-le-mariage-de-deux-ia-il-a-meme-promis-dy-aller.html",
-          "summary": "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la n...",
+          "date": "28 décembre 2026",
+          "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+          "summary": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l’on sait et comment réagir.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
@@ -143,10 +143,10 @@ window.VEILLE_DATA = {
         },
         {
           "date": "28 décembre 2026",
-          "title": "Un détail passé inaperçu depuis 1968 : Claude découvre un étrange éclair sur une photo de la NASA",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/un-detail-passe-inapercu-depuis-1968-claude-decouvre-un-etrange-eclair-sur-une-photo-de-la-nasa.html",
-          "summary": "On doit à Apollo 8 le « Lever de Terre », l'une des images les plus célèbres du XXe siècle. Celle que l'équipage a prise trois jours plus tard était tout aussi publique, et personne n'y avait rien remarqué.",
+          "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+          "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l’a retiré de son application : voici ce que l’on sait.",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
