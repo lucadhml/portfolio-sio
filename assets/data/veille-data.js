@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -77,19 +77,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "29 décembre 2026",
-          "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-          "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.",
+          "date": "23 novembre 2026",
+          "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
+          "source": "ANSSI",
+          "url": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
+          "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         },
         {
-          "date": "30 décembre 2026",
-          "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-          "source": "IT-Connect",
-          "url": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-          "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d’une VM pour viser l’hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu’il faut savoir.",
+          "date": "21 janvier 2026",
+          "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
+          "source": "CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
+          "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que...",
           "interest": "Cette publication alimente ma veille cybersécurité car elle met en avant un risque, une recommandation ou une pratique directement utile à connaître dans l'administration des systèmes et réseaux."
         }
       ]
@@ -127,6 +127,14 @@ window.VEILLE_DATA = {
         },
         {
           "date": "31 décembre 2026",
+          "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+          "source": "IT-Connect",
+          "url": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+          "summary": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l’API, accès : que vaut l’IA d’Elon Musk face à Claude, GPT et Gemini ? Voici l’essentiel.",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
+          "date": "31 décembre 2026",
           "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
           "source": "01net",
           "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
@@ -139,14 +147,6 @@ window.VEILLE_DATA = {
           "source": "01net",
           "url": "https://www.01net.com/actualites/les-humains-sont-si-stupides-les-propos-chocs-du-patron-de-lia-de-meta-sur-un-monde-sans-travailleurs.html",
           "summary": "En public, Mark Zuckerberg jure que l’intelligence artificielle doit « autonomiser » les humains plutôt que les remplacer. En privé, son bras droit sur l’IA tient un tout autre discours. D’après un enregistrement obtenu par le \"New York...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "30 décembre 2026",
-          "title": "PlayStation : Sony s’autorise à entraîner ses IA avec vos données personnelles, et vous ne pouvez pas refuser",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/playstation-sony-sautorise-a-entrainer-ses-ia-avec-vos-donnees-personnelles-et-vous-ne-pouvez-pas-refuser.html",
-          "summary": "Sans tambour ni trompette, et surtout avec près de trois mois de retard, Sony vient d’informer les joueurs PlayStation d’une mise à jour majeure de sa politique de confidentialité. Le constructeur s’ouvre désormais la porte à l’utilisati...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
