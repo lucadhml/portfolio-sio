@@ -1,5 +1,5 @@
 window.VEILLE_DATA = {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "methodologie": {
     "title": "Méthodologie de veille",
     "summary": "Ma veille technologique repose sur plusieurs sources complémentaires : IT-Connect, ANSSI et le CERT-FR pour la cybersécurité, 01net et Le Monde Informatique pour l'IA. Chaque jour, un script récupère automatiquement les nouvelles publications, calcule un score de pertinence par mots-clés, et sélectionne les 4 meilleures entrées par thème.",
@@ -134,19 +134,19 @@ window.VEILLE_DATA = {
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         },
         {
+          "date": "1 janvier 2027",
+          "title": "Des chercheurs développent une IA capable d’anticiper les risques cardiovasculaires",
+          "source": "01net",
+          "url": "https://www.01net.com/actualites/des-chercheurs-developpent-une-ia-capable-danticiper-les-risques-cardiovasculaires.html",
+          "summary": "Des chercheurs ont développé un nouvel outil d'intelligence artificielle capable de détecter des signes précoces de maladies cardiovasculaires. Une technologie qui pourrait aider les médecins à anticiper certains risques plusieurs années...",
+          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
+        },
+        {
           "date": "31 décembre 2026",
           "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
           "source": "01net",
           "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
           "summary": "Le juge Barry Clarke, président des Employment Tribunals d'Angleterre et du pays de Galles, en a eu marre des demandes de procédures rédigées par l'intelligence artificielle par des justiciables. Il a publié ce 21 décembre un guide compl...",
-          "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
-        },
-        {
-          "date": "30 décembre 2026",
-          "title": "« Les humains sont si stupides » : les propos chocs du patron de l’IA de Meta sur un monde sans travailleurs",
-          "source": "01net",
-          "url": "https://www.01net.com/actualites/les-humains-sont-si-stupides-les-propos-chocs-du-patron-de-lia-de-meta-sur-un-monde-sans-travailleurs.html",
-          "summary": "En public, Mark Zuckerberg jure que l’intelligence artificielle doit « autonomiser » les humains plutôt que les remplacer. En privé, son bras droit sur l’IA tient un tout autre discours. D’après un enregistrement obtenu par le \"New York...",
           "interest": "Cette publication alimente ma veille IA car elle montre un usage, un risque ou un impact professionnel lié à l'intelligence artificielle."
         }
       ]
